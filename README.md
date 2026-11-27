@@ -1,1 +1,1 @@
-#TTSFox - Text to Speech on Firefox. It use OS build-in TTS engines.
+# TTSFox - Text to Speech on Firefox. It uses your OS's built-in TTS engine.
